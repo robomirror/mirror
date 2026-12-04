@@ -391,7 +391,7 @@ fromHell.BlackBox 0.0.2,https://www.dropbox.com/s/fj6ozfq1uf23nsy/fromHell.Black
 fromHell.C22H30N2O2S 2.2,https://www.dropbox.com/s/xmdpc1i8b1xtsso/fromHell.C22H30N2O2S_2.2.jar?dl=1
 fromHell.C4H10O 1.5.1,https://www.dropbox.com/s/hne7pq1fo0dwmjg/fromHell.C4H10O_1.5.1.jar?dl=1
 fromHell.CHCl3 1.4.2,https://www.dropbox.com/s/9ipmp881g7e9fdz/fromHell.CHCl3_1.4.2.jar?dl=1
-frst.Incognito 1.0,https://github.com/DylanBruner/Incognito/raw/main/frst.Incognito_1.0.jar
+frst.Incognito 1.1,https://github.com/DylanBruner/Incognito/raw/main/frst.Incognito_1.1.jar
 fruits.NanoStrawbery 1.3,https://github.com/aleksey-zhidkov/rc-repo-mirror/raw/master/fruits.NanoStrawbery_1.3.jar
 fullsail.LaxativeTeaTwo 1.0,http://robocode-archive.strangeautomata.com/robots/fullsail.LaxativeTeaTwo_1.0.jar
 fullsail.SweetTea 1.1,http://robocode-archive.strangeautomata.com/robots/fullsail.SweetTea_1.1.jar
