@@ -608,6 +608,7 @@ lrem.micro.FalseProphet Alpha,http://robocode-archive.strangeautomata.com/robots
 lrem.micro.MoggFanatic 0.2,http://robocode-archive.strangeautomata.com/robots/lrem.micro.MoggFanatic_0.2.jar
 lrem.quickhack.QuickHack 1.0,http://robocode-archive.strangeautomata.com/robots/lrem.quickhack.QuickHack_1.0.jar
 lrem.Spectre 0.4.4,http://robocode-archive.strangeautomata.com/robots/lrem.Spectre_0.4.4.jar
+lt.Otter 1.0,https://github.com/DylanBruner/Incognito/raw/refs/heads/main/lt.Otter_1.0.jar
 lucasslf.Dodger 1.0,http://robocode-archive.strangeautomata.com/robots/lucasslf.Dodger_1.0.jar
 lucasslf.HariSeldon 0.2.1,http://robocode-archive.strangeautomata.com/robots/lucasslf.HariSeldon_0.2.1.jar
 lucasslf.Wiggins 0.6,http://robocode-archive.strangeautomata.com/robots/lucasslf.Wiggins_0.6.jar
