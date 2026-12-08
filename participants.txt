@@ -804,6 +804,7 @@ ph.mini.Archer 0.6.6,http://robocode-archive.strangeautomata.com/robots/ph.mini.
 ph.musketeer.Musketeer 0.6,http://robocode-archive.strangeautomata.com/robots/ph.musketeer.Musketeer_0.6.jar
 ph.Thinker 0.2.5,http://robocode-archive.strangeautomata.com/robots/ph.Thinker_0.2.5.jar
 pi.Dark 10,http://robocode-archive.strangeautomata.com/robots/pi.Dark_10.jar
+pi.PineappleBot 1.3,https://github.com/Otterman40/PineappleBot/releases/download/v1.3/PineappleBot_1.3.jar
 PK.Twardy 0.4.2,http://robocode-archive.strangeautomata.com/robots/PK.Twardy_0.4.2.jar
 pkbots.BoyTDSurfer 1.0,http://robocode-archive.strangeautomata.com/robots/pkbots.BoyTDSurfer_1.0.jar
 pkdeken.Paladin 1.0,http://robocode-archive.strangeautomata.com/robots/pkdeken.Paladin_1.0.jar
