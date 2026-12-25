@@ -713,6 +713,7 @@ ngf.nano.Sparky 0.1.5,http://robocode-archive.strangeautomata.com/robots/ngf.nan
 nic.Nicator 2.4,http://robocode-archive.strangeautomata.com/robots/nic.Nicator_2.4.jar
 nic.SnippetBot 1.0,http://robocode-archive.strangeautomata.com/robots/nic.SnippetBot_1.0.jar
 nkn.mini.Jskr0 0.1,http://robocode-archive.strangeautomata.com/robots/nkn.mini.Jskr0_0.1.jar
+nn.PokerFace 1.9.1,https://github.com/NicolasVautrin/PokerFace/releases/download/v1.9.1/nn.PokerFace_1.9.1.jar
 non.mega.NaN 0.1,http://robocode-archive.strangeautomata.com/robots/non.mega.NaN_0.1.jar
 non.mega.NoName 0.0,http://robocode-archive.strangeautomata.com/robots/non.mega.NoName_0.0.jar
 Noran.BitchingElk 0.054,http://robocode-archive.strangeautomata.com/robots/Noran.BitchingElk_0.054.jar
