@@ -499,7 +499,7 @@ jgap.JGAP6139 1.0,http://robocode-archive.strangeautomata.com/robots/jgap.JGAP61
 jgap.JGAP7247_2 1.0,http://robocode-archive.strangeautomata.com/robots/jgap.JGAP7247_2_1.0.jar
 jgap.JGAP7958 1.0,http://robocode-archive.strangeautomata.com/robots/jgap.JGAP7958_1.0.jar
 jje.BagPuss 1.2,http://robocode-archive.strangeautomata.com/robots/jje.BagPuss_1.2.jar
-jk.mega.DrussGT 3.1.20,https://www.dropbox.com/scl/fi/svfm75ubg52rf3nnmbcss/jk.mega.DrussGT_3.1.20.jar?rlkey=qun4zgf6kz01ukavgbis5i9oa&st=u99zypqj&dl=1
+jk.mega.DrussGT 4.0.0,https://www.dropbox.com/scl/fi/ehd5uiuq8ambw20zfkowt/jk.mega.DrussGT_4.0.0.jar?rlkey=5nr1g6ltjlodx4z8q9knbkc73&st=ort4t3k3&dl=1
 jk.melee.Neuromancer 7.12,https://www.dropbox.com/s/ctjzl08u2f3x3r0/jk.melee.Neuromancer_7.12.jar?dl=1
 jk.micro.Cotillion 0.8,https://www.dropbox.com/s/uqk265mlrsf0ogx/jk.micro.Cotillion_0.8.jar?dl=1
 jk.mini.CunobelinDC 1.2,https://www.dropbox.com/s/64apbg0rpztvtly/jk.mini.CunobelinDC_1.2.jar?dl=1
@@ -1017,7 +1017,7 @@ stelo.Mirror 1.1,http://robocode-archive.strangeautomata.com/robots/stelo.Mirror
 stelo.MirrorMicro 1.1,http://robocode-archive.strangeautomata.com/robots/stelo.MirrorMicro_1.1.jar
 stelo.MirrorNano 1.4,http://robocode-archive.strangeautomata.com/robots/stelo.MirrorNano_1.4.jar
 stelo.MoojukNano 1.2,http://robocode-archive.strangeautomata.com/robots/stelo.MoojukNano_1.2.jar
-stelo.NeuroVortex 1.3,https://github.com/kimtg/robocode-bots/releases/download/release/stelo.NeuroVortex_1.3.jar
+stelo.NeuroVortex 1.4,https://github.com/kimtg/robocode-bots/releases/download/release/stelo.NeuroVortex_1.4.jar
 stelo.PastFuture 2.3.2,https://github.com/kimtg/robocode-bots/releases/download/release/stelo.PastFuture_2.3.2.jar
 stelo.PatternRobot 1.0,http://robocode-archive.strangeautomata.com/robots/stelo.PatternRobot_1.0.jar
 stelo.PianistNano 1.3,http://robocode-archive.strangeautomata.com/robots/stelo.PianistNano_1.3.jar
