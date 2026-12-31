@@ -314,7 +314,7 @@ dz.GalbaMini 0.121,http://robocode-archive.strangeautomata.com/robots/dz.GalbaMi
 dz.MostlyHarmlessNano 2.1,http://robocode-archive.strangeautomata.com/robots/dz.MostlyHarmlessNano_2.1.jar
 dz.OthoMicro 0.12,http://robocode-archive.strangeautomata.com/robots/dz.OthoMicro_0.12.jar
 dz.OthoMini 0.15,http://robocode-archive.strangeautomata.com/robots/dz.OthoMini_0.15.jar
-e32.Omni 0.07,https://www.dropbox.com/scl/fi/ef6yptj00gyvcy53mecdw/e32.Omni_0.07.jar?rlkey=umqylu8f50mhdm7t20sv2gxcy&st=5bg5n4ap&dl=1
+e32.Omni 0.08,https://www.dropbox.com/scl/fi/gy2p6x9loe5gayogx21zm/e32.Omni_0.08.jar?rlkey=i37odlrvomftlbn7z8r0hixqn&st=tx7sb26g&dl=1
 eat.HumblePieLite 1.0,http://robocode-archive.strangeautomata.com/robots/eat.HumblePieLite_1.0.jar
 EBBU.Sim2 1.02,http://robocode-archive.strangeautomata.com/robots/EBBU.Sim2_1.02.jar
 ebo.Sparse 0.02,http://robocode-archive.strangeautomata.com/robots/ebo.Sparse_0.02.jar
